@@ -4,3 +4,4 @@
 * [Interesting Programming Languages](https://www.btbytes.com/pl.html)
 * [CodeLani | Build the next great programming language. CodeLani Version 4.0.0](https://codelani.com/)
 * [一体何モノなの? GraalVM入門編 / GraalVM for beginners - Speaker Deck](https://speakerdeck.com/hhiroshell/graalvm-for-beginners)
+* [neomatrix369/awesome-graal: A curated list of awesome resources for Graal, GraalVM, Truffle and related topics](https://github.com/neomatrix369/awesome-graal)
